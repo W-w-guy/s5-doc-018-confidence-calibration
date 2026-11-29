@@ -1,0 +1,1007 @@
+{
+ "fields": [
+  "party_a",
+  "total_fen",
+  "sign_date",
+  "uscc"
+ ],
+ "rows": [
+  {
+   "agreement": false,
+   "contract": "C01",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C01",
+   "correct": true,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.98",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C01",
+   "correct": true,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.97",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C01",
+   "correct": true,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C02",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C02",
+   "correct": true,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C02",
+   "correct": true,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.93",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C02",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": []
+  },
+  {
+   "agreement": true,
+   "contract": "C03",
+   "correct": true,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "1.00",
+   "penalties": []
+  },
+  {
+   "agreement": true,
+   "contract": "C03",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "1.00",
+   "penalties": []
+  },
+  {
+   "agreement": true,
+   "contract": "C03",
+   "correct": true,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": true,
+   "contract": "C03",
+   "correct": true,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.98",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C04",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C04",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.98",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C04",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.97",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C04",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C05",
+   "correct": true,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.95",
+   "markers": [],
+   "ocr_conf": "0.97",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C05",
+   "correct": true,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.94",
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C05",
+   "correct": true,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.90",
+   "markers": [],
+   "ocr_conf": "0.93",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C05",
+   "correct": false,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.88",
+   "markers": [],
+   "ocr_conf": "0.91",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C06",
+   "correct": true,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.93",
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C06",
+   "correct": true,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.91",
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C06",
+   "correct": false,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.86",
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C06",
+   "correct": false,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.84",
+   "markers": [],
+   "ocr_conf": "0.90",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C07",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.97",
+   "penalties": [
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C07",
+   "correct": true,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": [
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C07",
+   "correct": false,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": [
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C07",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": [
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C08",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.98",
+   "penalties": [
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C08",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": [
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C08",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": [
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C08",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": [
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C09",
+   "correct": true,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.92",
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": [
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C09",
+   "correct": false,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.90",
+   "markers": [],
+   "ocr_conf": "0.93",
+   "penalties": [
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C09",
+   "correct": false,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.87",
+   "markers": [],
+   "ocr_conf": "0.91",
+   "penalties": [
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C09",
+   "correct": false,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.85",
+   "markers": [],
+   "ocr_conf": "0.89",
+   "penalties": [
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C10",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.98",
+   "penalties": [
+    "stamp_overlap",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C10",
+   "correct": false,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": [
+    "stamp_overlap",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C10",
+   "correct": false,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": [
+    "stamp_overlap",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C10",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": [
+    "stamp_overlap",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C11",
+   "correct": true,
+   "extractor": "ocr_table",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.99",
+   "penalties": [
+    "ambiguous_location",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C11",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": [
+    "ambiguous_location",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C11",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.93",
+   "penalties": [
+    "ambiguous_location",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C11",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.90",
+   "penalties": [
+    "ambiguous_location",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C12",
+   "correct": false,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.97",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C12",
+   "correct": false,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.96",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C12",
+   "correct": false,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C12",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C13",
+   "correct": false,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.90",
+   "markers": [],
+   "ocr_conf": "0.94",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C13",
+   "correct": false,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.88",
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C13",
+   "correct": false,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.85",
+   "markers": [],
+   "ocr_conf": "0.90",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C13",
+   "correct": false,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.82",
+   "markers": [],
+   "ocr_conf": "0.88",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C14",
+   "correct": false,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": [
+    "conflict",
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C14",
+   "correct": false,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.93",
+   "penalties": [
+    "conflict",
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C14",
+   "correct": false,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.90",
+   "penalties": [
+    "conflict",
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C14",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.88",
+   "penalties": [
+    "conflict",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C15",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.92",
+   "penalties": [
+    "conflict",
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C15",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.90",
+   "penalties": [
+    "conflict",
+    "ambiguous_location"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C15",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.86",
+   "penalties": [
+    "conflict",
+    "ambiguous_location",
+    "fuzzy_located"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C15",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.80",
+   "penalties": [
+    "conflict",
+    "ambiguous_location",
+    "fuzzy_located",
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C16",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.62",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C16",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.58",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C16",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.55",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C16",
+   "correct": false,
+   "extractor": "ocr_table",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.20",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C17",
+   "correct": false,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.60",
+   "markers": [],
+   "ocr_conf": "0.70",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C17",
+   "correct": false,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.55",
+   "markers": [],
+   "ocr_conf": "0.66",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C17",
+   "correct": false,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.50",
+   "markers": [],
+   "ocr_conf": "0.60",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C17",
+   "correct": false,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.25",
+   "markers": [],
+   "ocr_conf": "0.30",
+   "penalties": [
+    "conflict",
+    "stamp_overlap"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C18",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [
+    "amount_case_mismatch"
+   ],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C18",
+   "correct": false,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [
+    "tax_inconsistent"
+   ],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C18",
+   "correct": false,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [
+    "number_not_in_source"
+   ],
+   "ocr_conf": "0.98",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C18",
+   "correct": false,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [
+    "uscc_checksum_failed"
+   ],
+   "ocr_conf": "0.99",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C19",
+   "correct": true,
+   "extractor": "rule",
+   "field": "party_a",
+   "llm_self": null,
+   "markers": [
+    "location_missing"
+   ],
+   "ocr_conf": "0.98",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C19",
+   "correct": false,
+   "extractor": "rule",
+   "field": "total_fen",
+   "llm_self": null,
+   "markers": [
+    "milestone_sum_mismatch"
+   ],
+   "ocr_conf": "0.97",
+   "penalties": []
+  },
+  {
+   "agreement": true,
+   "contract": "C19",
+   "correct": true,
+   "extractor": "rule",
+   "field": "sign_date",
+   "llm_self": null,
+   "markers": [
+    "amount_case_mismatch",
+    "tax_inconsistent"
+   ],
+   "ocr_conf": "0.96",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C19",
+   "correct": true,
+   "extractor": "rule",
+   "field": "uscc",
+   "llm_self": null,
+   "markers": [],
+   "ocr_conf": "0.95",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C20",
+   "correct": false,
+   "extractor": "llm",
+   "field": "party_a",
+   "llm_self": "0.91",
+   "markers": [
+    "amount_case_mismatch"
+   ],
+   "ocr_conf": "0.93",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": false,
+   "contract": "C20",
+   "correct": false,
+   "extractor": "llm",
+   "field": "total_fen",
+   "llm_self": "0.89",
+   "markers": [],
+   "ocr_conf": "0.91",
+   "penalties": [
+    "conflict"
+   ]
+  },
+  {
+   "agreement": true,
+   "contract": "C20",
+   "correct": true,
+   "extractor": "llm",
+   "field": "sign_date",
+   "llm_self": "0.86",
+   "markers": [],
+   "ocr_conf": "0.89",
+   "penalties": []
+  },
+  {
+   "agreement": false,
+   "contract": "C20",
+   "correct": true,
+   "extractor": "llm",
+   "field": "uscc",
+   "llm_self": "0.90",
+   "markers": [],
+   "ocr_conf": "0.87",
+   "penalties": []
+  }
+ ]
+}

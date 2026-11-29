@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" font-family="Helvetica,Arial,sans-serif">
+<rect width="520" height="320" fill="#ffffff"/>
+<line x1="56" y1="276.0" x2="504" y2="276.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="279.0" font-size="10" fill="#666666" text-anchor="end">0</text>
+<line x1="56" y1="225.6" x2="504" y2="225.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="228.6" font-size="10" fill="#666666" text-anchor="end">0.2</text>
+<line x1="56" y1="175.2" x2="504" y2="175.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="178.2" font-size="10" fill="#666666" text-anchor="end">0.4</text>
+<line x1="56" y1="124.8" x2="504" y2="124.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="127.8" font-size="10" fill="#666666" text-anchor="end">0.6</text>
+<line x1="56" y1="74.4" x2="504" y2="74.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="77.4" font-size="10" fill="#666666" text-anchor="end">0.8</text>
+<line x1="56" y1="24.0" x2="504" y2="24.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50" y="27.0" font-size="10" fill="#666666" text-anchor="end">1</text>
+<line x1="56" y1="24" x2="56" y2="276" stroke="#333333" stroke-width="1"/>
+<line x1="56" y1="276" x2="504" y2="276" stroke="#333333" stroke-width="1"/>
+<text x="78.4" y="290" font-size="9" fill="#666666" text-anchor="middle">0.0</text>
+<text x="123.2" y="290" font-size="9" fill="#666666" text-anchor="middle">0.1</text>
+<text x="168.0" y="290" font-size="9" fill="#666666" text-anchor="middle">0.2</text>
+<text x="212.8" y="290" font-size="9" fill="#666666" text-anchor="middle">0.3</text>
+<text x="257.6" y="290" font-size="9" fill="#666666" text-anchor="middle">0.4</text>
+<text x="302.4" y="290" font-size="9" fill="#666666" text-anchor="middle">0.5</text>
+<text x="347.2" y="290" font-size="9" fill="#666666" text-anchor="middle">0.6</text>
+<text x="392.0" y="290" font-size="9" fill="#666666" text-anchor="middle">0.7</text>
+<text x="436.8" y="290" font-size="9" fill="#666666" text-anchor="middle">0.8</text>
+<text x="481.6" y="290" font-size="9" fill="#666666" text-anchor="middle">0.9</text>
+<text x="280" y="314" font-size="10" fill="#333333" text-anchor="middle">confidence bin (lower bound)</text>
+<text x="14" y="150" font-size="10" fill="#333333" transform="rotate(-90 14 150)" text-anchor="middle">accuracy</text>
+<polyline points="78.4,276.0 123.2,276.0 168.0,276.0 212.8,276.0 257.6,276.0 302.4,250.8 347.2,164.0 392.0,132.0 436.8,78.0 481.6,83.3" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="78.4" cy="276.0" r="3" fill="#1f6feb"/>
+<circle cx="123.2" cy="276.0" r="3" fill="#1f6feb"/>
+<circle cx="168.0" cy="276.0" r="3" fill="#1f6feb"/>
+<circle cx="212.8" cy="276.0" r="3" fill="#1f6feb"/>
+<circle cx="257.6" cy="276.0" r="3" fill="#1f6feb"/>
+<circle cx="302.4" cy="250.8" r="3" fill="#1f6feb"/>
+<circle cx="347.2" cy="164.0" r="3" fill="#1f6feb"/>
+<circle cx="392.0" cy="132.0" r="3" fill="#1f6feb"/>
+<circle cx="436.8" cy="78.0" r="3" fill="#1f6feb"/>
+<circle cx="481.6" cy="83.3" r="3" fill="#1f6feb"/>
+<polyline points="78.4,276.0 123.2,276.0 168.0,276.0 212.8,276.0 257.6,276.0 302.4,250.8 347.2,164.0 392.0,132.0 436.8,78.0 481.6,24.0" fill="none" stroke="#d29922" stroke-width="2"/>
+<circle cx="78.4" cy="276.0" r="3" fill="#d29922"/>
+<circle cx="123.2" cy="276.0" r="3" fill="#d29922"/>
+<circle cx="168.0" cy="276.0" r="3" fill="#d29922"/>
+<circle cx="212.8" cy="276.0" r="3" fill="#d29922"/>
+<circle cx="257.6" cy="276.0" r="3" fill="#d29922"/>
+<circle cx="302.4" cy="250.8" r="3" fill="#d29922"/>
+<circle cx="347.2" cy="164.0" r="3" fill="#d29922"/>
+<circle cx="392.0" cy="132.0" r="3" fill="#d29922"/>
+<circle cx="436.8" cy="78.0" r="3" fill="#d29922"/>
+<circle cx="481.6" cy="24.0" r="3" fill="#d29922"/>
+<text x="64" y="36" font-size="10" fill="#1f6feb">all 80 fields</text>
+<text x="64" y="50" font-size="10" fill="#d29922">excluding forced-marker fields</text>
+</svg>

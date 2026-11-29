@@ -1,0 +1,23 @@
+原件（未变异）                                            PASS     全部业务测试通过
+M1 rule 先验 0.95->0.90                              [CAUGHT]  test_ac1_formula.py,test_ac2_forced_flag.py,test_ac3_org_override.py,test_ac4_calibration.py,test_contract.py
+M2 关掉几何平均（改用基础分直接乘）                                [CAUGHT]  test_ac1_formula.py,test_ac4_calibration.py
+M3 conflict 惩罚 0.50->0.60                          [CAUGHT]  test_ac1_formula.py,test_ac3_org_override.py,test_ac4_calibration.py
+M4 一致性奖励 0.05->0.10                                [CAUGHT]  test_ac1_formula.py
+M5 关掉一致性奖励                                         [CAUGHT]  test_ac1_formula.py,test_ac2_forced_flag.py,test_ac4_calibration.py
+M6 上限截断 1->0.99                                    [CAUGHT]  test_ac1_formula.py,test_ac2_forced_flag.py
+M7 下限截断 0->0.01                                    [CAUGHT]  test_ac1_formula.py
+M8 多惩罚叠加改成取最小                                      [CAUGHT]  test_ac1_formula.py
+M9 阈值判据 < 改成 <=                                    [CAUGHT]  test_ac2_forced_flag.py
+M10 强制标记少一个（tax_inconsistent）                      [CAUGHT]  test_ac2_forced_flag.py
+M11 置信度精度 6 位->4 位                                 [CAUGHT]  test_ac1_formula.py,test_ac2_forced_flag.py,test_ac3_org_override.py
+M12 舍入方式 HALF_UP->DOWN                             [CAUGHT]  test_ac1_formula.py
+M13 默认复核阈值 0.90->0.85                              [CAUGHT]  test_ac2_forced_flag.py,test_contract.py
+M14 score_field 不套用外部配置（org 覆盖失效）                  [CAUGHT]  test_ac1_formula.py,test_ac2_forced_flag.py,test_ac3_org_override.py
+M15 resolve 只读 default 行（org 覆盖失效）                 [CAUGHT]  test_ac3_org_override.py
+M16 不留配置版本记录                                       [CAUGHT]  test_ac3_org_override.py
+M17 分箱边界 [0,0.1) 改成按 0.2 宽（少一半箱）                   [CAUGHT]  test_ac4_calibration.py
+M18 分箱正确率分母用总数而非箱内数                                [CAUGHT]  test_ac4_calibration.py
+还原后复跑                                              PASS     []
+交付树未被改动                                            PASS     12 个文件 sha256 一致
+
+变异 18 个：CAUGHT 18，MISSED 0，INVALID 0

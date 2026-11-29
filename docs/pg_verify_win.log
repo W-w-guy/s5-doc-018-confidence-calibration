@@ -1,0 +1,25 @@
+# 真库验证原始输出 · Windows 侧
+# 环境：PostgreSQL 16.2 (x86_64-pc-windows-mingw64) + psycopg2 2.9.13 + SQLAlchemy 2.1.9 + Alembic 1.20.1
+# 库：由 pgserver 随附的 PostgreSQL 16.2 二进制以固定端口 55434 启动，独立 pgdata，非 sqlite、非内存模拟
+# 命令：python tools/pg_verify.py --url postgresql+psycopg2://postgres@127.0.0.1:55434/confdb
+# 说明：脚本默认先 DROP SCHEMA public CASCADE 再从 Alembic 迁移重建，因此可重复执行，结果恒定
+[PASS] P1 连到的是 PostgreSQL 16  server_version_num=160002 ｜ PostgreSQL 16.2 on x86_64-pc-mingw64, compiled by gcc.exe (x86_64-posix-seh-rev2, Built by MinGW-W64 project) 12.2.0, 64-bit
+[PASS] P2 alembic upgrade head 后回读版本  alembic_version=0001_init
+[PASS] P3 doc_confidence_config 列名与顺序  10 列一致
+[PASS] P4 doc_confidence_config_version 列名与顺序  13 列一致
+[PASS] P5 唯一约束 (org_id, config_key) 存在于 pg_constraint  UNIQUE (org_id, config_key)
+[PASS] P6 CHECK 非空约束存在  CHECK ((config_value <> ''::text))
+[PASS] P7 org_id 索引存在  doc_confidence_config_pkey,uq_conf_cfg_org_key,ix_doc_confidence_config_org_id
+[PASS] P8 默认系数种子行数  default=9 全表=9 期望=9
+[PASS] P9 未覆盖的 org 与 default 得分相同（三级兜底生效）  org-b=0.465500 default=0.465500
+[PASS] P10 AC3 同一候选在覆盖前后得分变化（PostgreSQL）  覆盖前=0.465500 覆盖后=0.744800
+[PASS] P11 覆盖只影响该 org，default 不变  org-a=0.80 default=0.50
+[PASS] P12 覆盖 org-a 后 default 得分一字符不变  0.465500
+[PASS] P13 版本记录含 old/new/version/changed_by  ('penalty.conflict', None, '0.80', 1, 'evaluation_engineer')
+[PASS] P14 第二次修改 version 递增且 old_value 是上一次的新值  [(None, '0.80', 1), ('0.80', '0.60', 2)]
+[PASS] P15 downgrade base 后两张表消失  []
+[PASS] P16 再 upgrade head 后结构一致、版本回 head  10 列 / rev=0001_init
+[PASS] P17 PostgreSQL 与 sqlite 五组输入得分/标红逐字符一致  5 组一致，示例 ('0.465500', True, ('below_threshold:0.90',))
+
+SUMMARY 17/17 PASS
+（PostgreSQL 160002；PostgreSQL 16.2）

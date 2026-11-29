@@ -1,0 +1,16 @@
+[PASS] AC0 标注数据与手写定义一致（可复现）  [CHECK] 标注数据与手写定义一致  80 行  PASS
+[PASS] AC0.1 20 份合同 × 4 字段 = 80 个标注字段  n=80 contracts=20
+[PASS] AC1 公式各分支（llm_self/多惩罚/截断）  20 passed
+[PASS] AC2 强制标记无论分数都 flagged  21 passed
+[PASS] AC3 按 org 覆盖系数后得分变化  14 passed
+[PASS] AC4 校准报告 10 分箱样本数与正确率  13 passed
+[PASS] AC5 契约/复核队列/迁移可升降  10 passed
+[PASS] AC6 全量测试  78 passed
+[PASS] AC6.1 分项之和 == 全量  20 + 21 + 14 + 13 + 10 = 78 / 全量 78
+[PASS] AC7 变异自测  CAUGHT 18 / MISSED 0 / INVALID 0
+[PASS] AC8 包内无真实个人信息/客户名称  scanned=30 hits=0
+[PASS] AC9 打包闸门与扫描器自测  GATE SELFTEST PASS（0 项失败）
+[PASS] AC10 校准报告幂等（连跑两次同 sha256）  971d9b77812cecc7...
+[PASS] AC11 打包幂等（连打两次同 sha256）  70afbf9f8cfb5fa1...
+
+SUMMARY 14/14 PASS | SKIP 0（未真跑，不计入通过）
