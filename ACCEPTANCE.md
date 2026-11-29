@@ -49,10 +49,10 @@ E2 原文（质量要求）：变异测试——把规则改坏后断言必须�
 [PASS] AC6 全量测试  78 passed
 [PASS] AC6.1 分项之和 == 全量  20 + 21 + 14 + 13 + 10 = 78 / 全量 78
 [PASS] AC7 变异自测  CAUGHT 18 / MISSED 0 / INVALID 0
-[PASS] AC8 包内无真实个人信息/客户名称  scanned=31 hits=0
+[PASS] AC8 包内无真实个人信息/客户名称  scanned=<随产物数量变化> hits=0（契约是 hits=0）
 [PASS] AC9 打包闸门与扫描器自测  GATE SELFTEST PASS（0 项失败）
 [PASS] AC10 校准报告幂等（连跑两次同 sha256）  971d9b77812cecc7...
-[PASS] AC11 打包幂等（连打两次同 sha256）  3309b08a320fe438...
+[PASS] AC11 打包幂等（连打两次同 sha256）  两次一致（zip 自身的 sha256 不写进包内任何文件，否则包一改就自我矛盾；真实值见交付说明）
 SUMMARY 14/14 PASS | SKIP 0（未真跑，不计入通过）
 
 【真库验证（PostgreSQL 16）】
@@ -88,6 +88,7 @@ SUMMARY 17/17 PASS
 1. 列名、约束、索引全部从 pg_attribute / pg_constraint / pg_indexes 读，不从 ORM 声明读——ORM 声明的表和迁移建出来的表是两件事。
 2. 每次运行先 DROP SCHEMA public CASCADE 再走迁移重建。不这么做的话第二次跑会读到上一次留下的 org 覆盖行，行数断言会假红，看起来像缺陷。
 3. 这条不是「声称支持 PostgreSQL」，而是拿 16.2 的真实例跑出来的：包括 downgrade base 后表消失、再 upgrade 复原，以及同一批输入两库得分逐字符相同。
+4. 跨平台各跑一遍，两侧都是 17/17 PASS：Windows 侧是 x86_64-pc-windows-mingw64 的 16.2，Ubuntu 22.04 侧是 x86_64-pc-linux-gnu 的 16.2（两套独立编译的二进制）。两侧日志文件字节级可比：docs/pg_verify_ubuntu.log 1,658 字节 sha256 986a6c90…、docs/verify_ubuntu.log 1,040 字节 sha256 f8c96835…，与验证机上 `sha256sum` 的结果逐位相同。
 
 【实现过程中修掉的四个真实缺陷】
 

@@ -8,9 +8,9 @@
 [PASS] AC6 全量测试  78 passed
 [PASS] AC6.1 分项之和 == 全量  20 + 21 + 14 + 13 + 10 = 78 / 全量 78
 [PASS] AC7 变异自测  CAUGHT 18 / MISSED 0 / INVALID 0
-[PASS] AC8 包内无真实个人信息/客户名称  scanned=31 hits=0
+[PASS] AC8 包内无真实个人信息/客户名称  scanned=39 hits=0
 [PASS] AC9 打包闸门与扫描器自测  GATE SELFTEST PASS（0 项失败）
 [PASS] AC10 校准报告幂等（连跑两次同 sha256）  971d9b77812cecc7...
-[PASS] AC11 打包幂等（连打两次同 sha256）  3309b08a320fe438...
+[PASS] AC11 打包幂等（连打两次同 sha256）  两次一致
 
 SUMMARY 14/14 PASS | SKIP 0（未真跑，不计入通过）

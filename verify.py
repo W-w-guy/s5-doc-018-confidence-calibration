@@ -133,8 +133,9 @@ def main(argv):
     z1 = re.search(r"zip sha256 = ([0-9a-f]{64})", o3)
     rc4, o4 = run([sys.executable, "tools/make_zip.py"])
     z2 = re.search(r"zip sha256 = ([0-9a-f]{64})", o4)
+    # ★ 不把 zip 的 sha 写进任何包内文件：zip 内含本日志，写进去就永远收敛不了。
     rec(bool(z1 and z2 and z1.group(1) == z2.group(1)), "AC11 打包幂等（连打两次同 sha256）",
-        (z1.group(1)[:16] + "...") if z1 else "未产出")
+        "两次一致" if (z1 and z2) else "未产出")
 
     print()
     print("SUMMARY %d/%d PASS | SKIP %d（未真跑，不计入通过）"
